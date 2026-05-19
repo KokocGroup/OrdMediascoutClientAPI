@@ -287,7 +287,7 @@ class CreateClientRequest(BaseModel):
     epayNumber: Optional[str] = Field(None, description='Номер электронного средства платежа')
     regNumber: Optional[str] = Field(None, description='Регистрационный номер либо его аналог')
     oksmNumber: Optional[str] = Field(None, description='Код страны регистрации юр. лица в соответствии с ОКСМ')
-
+    physicalPersonAddress: Optional[str] = Field(None, description='Адрес регистрации (для ФЛ/самозанятых и ИП)')
 
 class CreateFinalContractRequest(BaseModel):
     class Config:
